@@ -1,0 +1,2 @@
+# vinai-privacy
+PrivacyPolicy
