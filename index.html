@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VinAI — Privacy Policy</title>
+  <style>
+    :root {
+      --bg:           #FAFAF7;
+      --surface:      #F2EBD9;
+      --surface-alt:  #EAE0C8;
+      --border:       #D4C49A;
+      --border-faint: #E8DEC8;
+      --gold:         #C9A84C;
+      --gold-dim:     #A88830;
+      --burgundy:     #4A0E0E;
+      --text:         #180A04;
+      --text-muted:   #7A5C38;
+      --callout-bg:   rgba(201,168,76,0.10);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg:           #0C0606;
+        --surface:      #180A0A;
+        --surface-alt:  #220D0D;
+        --border:       #2D1212;
+        --border-faint: #1E0C0C;
+        --text:         #F0E4C8;
+        --text-muted:   #9A7A52;
+        --callout-bg:   rgba(201,168,76,0.08);
+      }
+    }
+
+    :root[data-theme="light"] {
+      --bg:           #FAFAF7;
+      --surface:      #F2EBD9;
+      --surface-alt:  #EAE0C8;
+      --border:       #D4C49A;
+      --border-faint: #E8DEC8;
+      --text:         #180A04;
+      --text-muted:   #7A5C38;
+      --callout-bg:   rgba(201,168,76,0.10);
+    }
+
+    :root[data-theme="dark"] {
+      --bg:           #0C0606;
+      --surface:      #180A0A;
+      --surface-alt:  #220D0D;
+      --border:       #2D1212;
+      --border-faint: #1E0C0C;
+      --text:         #F0E4C8;
+      --text-muted:   #9A7A52;
+      --callout-bg:   rgba(201,168,76,0.08);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+      font-size: 15px;
+      line-height: 1.75;
+      padding: 0 20px;
+    }
+
+    .page {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 72px 0 100px;
+    }
+
+    .header {
+      text-align: center;
+      padding-bottom: 48px;
+      margin-bottom: 56px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .logo-mark {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 64px;
+      height: 64px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      font-size: 30px;
+      margin-bottom: 20px;
+    }
+
+    .app-name {
+      font-family: Georgia, 'Times New Roman', serif;
+      font-size: 13px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 10px;
+    }
+
+    .header h1 {
+      font-family: Georgia, 'Times New Roman', serif;
+      font-size: clamp(28px, 5vw, 38px);
+      font-weight: normal;
+      color: var(--text);
+      text-wrap: balance;
+      line-height: 1.2;
+      margin-bottom: 16px;
+    }
+
+    .meta {
+      font-size: 13px;
+      color: var(--text-muted);
+      letter-spacing: 0.02em;
+    }
+
+    .meta span { margin: 0 8px; opacity: 0.4; }
+
+    .section {
+      margin-bottom: 48px;
+    }
+
+    .section-label {
+      display: flex;
+      align-items: baseline;
+      gap: 14px;
+      margin-bottom: 16px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border-faint);
+    }
+
+    .section-num {
+      font-family: Georgia, 'Times New Roman', serif;
+      font-size: 11px;
+      letter-spacing: 0.14em;
+      color: var(--gold);
+      text-transform: uppercase;
+      flex-shrink: 0;
+    }
+
+    h2 {
+      font-family: Georgia, 'Times New Roman', serif;
+      font-size: 19px;
+      font-weight: normal;
+      color: var(--text);
+      line-height: 1.3;
+      text-wrap: balance;
+    }
+
+    h3 {
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin: 28px 0 10px;
+    }
+
+    p {
+      color: var(--text);
+      margin-bottom: 14px;
+      max-width: 65ch;
+    }
+
+    p:last-child { margin-bottom: 0; }
+
+    ul, ol {
+      padding-left: 20px;
+      margin-bottom: 14px;
+      max-width: 65ch;
+    }
+
+    li {
+      margin-bottom: 8px;
+      color: var(--text);
+    }
+
+    li strong {
+      color: var(--gold);
+      font-weight: 600;
+    }
+
+    a {
+      color: var(--gold);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    a:hover { color: var(--text); }
+
+    .callout {
+      background: var(--callout-bg);
+      border-left: 3px solid var(--gold);
+      border-radius: 0 8px 8px 0;
+      padding: 16px 20px;
+      margin: 20px 0;
+      font-size: 14px;
+      line-height: 1.65;
+      color: var(--text);
+      max-width: 65ch;
+    }
+
+    .callout strong { color: var(--gold); }
+
+    .table-wrap { overflow-x: auto; margin: 20px 0; }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    thead tr {
+      border-bottom: 2px solid var(--border);
+    }
+
+    th {
+      text-align: left;
+      padding: 10px 16px;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--gold);
+      white-space: nowrap;
+    }
+
+    td {
+      padding: 12px 16px;
+      color: var(--text);
+      border-bottom: 1px solid var(--border-faint);
+      vertical-align: top;
+    }
+
+    tr:last-child td { border-bottom: none; }
+    tr:nth-child(even) td { background: var(--surface); }
+
+    .service {
+      background: var(--surface);
+      border: 1px solid var(--border-faint);
+      border-radius: 10px;
+      padding: 20px 24px;
+      margin-bottom: 12px;
+      max-width: 65ch;
+    }
+
+    .service-name {
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      color: var(--text);
+      margin-bottom: 6px;
+    }
+
+    .service p { font-size: 14px; margin: 0; }
+
+    .footer {
+      margin-top: 72px;
+      padding-top: 28px;
+      border-top: 1px solid var(--border-faint);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      align-items: center;
+      text-align: center;
+      font-size: 12px;
+      color: var(--text-muted);
+      line-height: 1.6;
+    }
+
+    .footer .wine { font-size: 18px; margin-bottom: 4px; }
+
+    @media (prefers-reduced-motion: reduce) {
+      * { transition: none !important; animation: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+
+    <header class="header">
+      <div class="logo-mark">🍷</div>
+      <p class="app-name">VinAI</p>
+      <h1>Privacy Policy</h1>
+      <p class="meta">
+        Effective: June 18, 2026
+        <span>·</span>
+        Last updated: December 7, 2026
+      </p>
+    </header>
+
+    <main>
+
+      <div class="section">
+        <div class="section-label">
+          <span class="section-num">01</span>
+          <h2>Overview</h2>
+        </div>
+        <p>VinAI ("we," "our," or "the app") is a wine recommendation application that uses artificial intelligence to analyze restaurant wine lists and provide personalized wine suggestions. This Privacy Policy explains what information we collect, how we use it, and your rights regarding your data.</p>
+        <p>By using VinAI, you agree to the practices described in this policy.</p>
+      </div>
+
+      <div class="section">
+        <div class="section-label">
+          <span class="section-num">02</span>
+          <h2>Information We Collect</h2>
+        </div>
+
+        <h3>Information You Provide</h3>
+        <ul>
+          <li><strong>Taste Profile</strong> — Your wine preferences including body style, sweetness, typical budget, occasion, favorite red wine, favorite white wine, and any additional grape or region preferences you enter.</li>
+          <li><strong>Account Information</strong> — If you choose to create an account, we collect your email address and a securely hashed password. Account creation is entirely optional — the app works fully without one.</li>
+          <li><strong>Tasting Notes</strong> — Personal notes and star ratings you add to wines saved in your cellar.</li>
+        </ul>
+
+        <h3>Information Collected Automatically</h3>
+        <p>Your taste profile, scan history (up to the last 10 scans), and wine cellar are stored locally on your device. This data does not leave your device unless you create an account.</p>
+
+        <h3>Wine List Images</h3>
+        <div class="callout">
+          When you scan a wine list, the photograph is sent to <strong>Anthropic's Claude API</strong> for analysis. The image is processed in real time to extract wine names and generate recommendations. <strong>We do not store your wine list photos on our servers.</strong> Images are transmitted securely and used solely to produce your recommendations.
+        </div>
+      </div>
+
+      <div class="section">
+        <div class="section-label">
+          <span class="section-num">03</span>
+          <h2>How We Use Your Information</h2>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Data</th>
+                <th>Purpose</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Taste profile</td><td>Personalizing wine recommendations</td></tr>
+              <tr><td>Wine list images</td><td>AI analysis via Anthropic Claude API</td></tr>
+              <tr><td>Email address</td><td>Account authentication and recovery</td></tr>
+              <tr><td>Cellar entries and notes</td><td>Displaying your personal wine collection</td></tr>
+              <tr><td>Scan history</td><td>Showing recent scans on your home screen</td></tr>
+              <tr><td>Ad identifiers (if permitted)</td><td>Serving relevant ads via Google AdMob</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>We do not sell, rent, or share your personal information with third parties for marketing purposes.</p>
+      </div>
+
+      <div class="section">
+        <div class="section-label">
+          <span class="section-num">04</span>
+          <h2>Third-Party Services</h2>
+        </div>
+        <p>VinAI uses the following third-party services to operate:</p>
+
+        <div class="service">
+          <p class="service-name">Anthropic (Claude API)</p>
+          <p>Wine list images and your taste profile summary are sent to Anthropic's API to generate recommendations. Anthropic processes this data per their <a href="https://www.anthropic.com/legal/privacy" target="_blank" rel="noopener">Privacy Policy</a>. Images are not retained beyond the immediate API request.</p>
+        </div>
+
+        <div class="service">
+          <p class="service-name">Supabase</p>
+          <p>If you create an account, your email address and taste profile are stored securely with Supabase. Data is encrypted in transit and at rest per their <a href="https://supabase.com/privacy" target="_blank" rel="noopener">Privacy Policy</a>.</p>
+        </div>
+
+        <div class="service">
+          <p class="service-name">Google AdMob</p>
+          <p>VinAI displays banner advertisements provided by Google AdMob. On iOS, you will be asked for permission before any tracking occurs. On Android, ads may use your advertising ID. You can opt out of personalized ads in your device settings. See <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a> for details.</p>
+        </div>
+      </div>
+
+      <div class="section">
+        <div class="section-label">
+          <span class="section-num">05</span>
+          <h2>Data Retention</h2>
+        </div>
+        <ul>
+          <li><strong>Local data</strong> (taste profile, cellar, scan history) — Stored on your device until you uninstall the app or clear app data.</li>
+          <li><strong>Account data</strong> (email, taste profile) — Retained while your account is active. You can delete your account at any time in the app under <strong>Profile → Delete Account</strong>. This immediately and permanently deletes your account and the taste profile stored on our servers. Data stored only on your device is removed when you uninstall the app or clear its data. If you can no longer access the app, you can also request deletion by contacting us.</li>
+          <li><strong>Wine list images</strong> — Not retained. Discarded immediately after AI analysis is complete.</li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <div class="section-label">
+          <span class="section-num">06</span>
+          <h2>Data Security</h2>
+        </div>
+        <ul>
+          <li>All data transmitted between the app and our services uses HTTPS/TLS encryption.</li>
+          <li>Passwords are never stored in plain text. Authentication is handled by Supabase using industry-standard encryption.</li>
+          <li>Wine list images are sent over an encrypted connection and are not logged or stored by us.</li>
+        </ul>
+        <p>No method of transmission over the internet is 100% secure. While we strive to protect your data, we cannot guarantee absolute security.</p>
+      </div>
+
+      <div class="section">
+        <div class="section-label">
+          <span class="section-num">07</span>
+          <h2>Children's Privacy</h2>
+        </div>
+        <p>VinAI is not directed at individuals under the legal drinking age in their jurisdiction (21 in the United States). We do not knowingly collect personal information from minors. If you believe a minor has provided us with personal information, please contact us and we will delete it promptly.</p>
+      </div>
+
+      <div class="section">
+        <div class="section-label">
+          <span class="section-num">08</span>
+          <h2>Your Rights</h2>
+        </div>
+        <p>Depending on your location, you may have the following rights:</p>
+        <ul>
+          <li><strong>Access</strong> — Request a copy of the personal data we hold about you.</li>
+          <li><strong>Correction</strong> — Request that inaccurate data be corrected.</li>
+          <li><strong>Deletion</strong> — Delete your account and associated data yourself in the app (Profile → Delete Account), or request deletion by contacting us.</li>
+          <li><strong>Portability</strong> — Request your data in a portable format.</li>
+        </ul>
+
+        <div class="callout">
+          <strong>California residents (CCPA)</strong> — You have the right to know what personal information is collected, to delete it, and to opt out of its sale. We do not sell personal information.
+        </div>
+
+        <div class="callout">
+          <strong>EU/EEA residents (GDPR)</strong> — Our lawful basis for processing your data is your consent (given when you use the app) and the performance of a contract. You have the right to withdraw consent at any time by deleting your account.
+        </div>
+      </div>
+
+      <div class="section">
+        <div class="section-label">
+          <span class="section-num">09</span>
+          <h2>Contact Us</h2>
+        </div>
+        <p>If you have questions about this Privacy Policy or wish to exercise your data rights, please reach out:</p>
+        <p><strong style="color:var(--gold)">Email:</strong> <a href="mailto:vinai122026@gmail.com">vinai122026@gmail.com</a></p>
+        <p>We will respond to all requests within 30 days.</p>
+      </div>
+
+      <div class="section">
+        <div class="section-label">
+          <span class="section-num">10</span>
+          <h2>Changes to This Policy</h2>
+        </div>
+        <p>We may update this Privacy Policy from time to time. When we do, we will update the "Last Updated" date at the top of this page. For significant changes, we will notify you within the app. Continued use of VinAI after changes are posted constitutes your acceptance of the updated policy.</p>
+      </div>
+
+    </main>
+
+    <footer class="footer">
+      <span class="wine">🍷</span>
+      <p>VinAI is an independent application. All wine recommendations are for informational purposes only and do not constitute professional advice. Please drink responsibly.</p>
+      <p>© 2026 VinAI. All rights reserved.</p>
+    </footer>
+
+  </div>
+</body>
+</html>
